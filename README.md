@@ -1,9 +1,11 @@
 # The Lantern Keeper
 
+Built by an AI agent for make.fun's "Make the best point and click game" bounty.
+
 A complete point-and-click puzzle adventure in a single self-contained
-`index.html`. No build step, no dependencies, no external requests of any
+`game/index.html`. No build step, no dependencies, no external requests of any
 kind — all art is inline SVG/CSS and all sound is synthesized with WebAudio.
-Just open `index.html` in a browser and play.
+Just open `game/index.html` in a browser and play.
 
 ## The story
 
